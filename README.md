@@ -1,5 +1,7 @@
 # KUMO 雲: concept website (Mark 3)
 
+**Live demo:** https://4pfanas.github.io/kumo-mark-3/
+
 A bilingual (English / Arabic) concept website proposal for **KUMO**, a Kyoto home-inspired *famiresu* (Japanese family restaurant) in a reimagined 1980s villa on Al Wasl Road, Dubai. Sushi bar, robata grill, a glowing matcha bar, and **Café Kumo** slow mornings from 8 AM.
 
 This is the third iteration of the concept. It opens with a scroll-driven 3D scene, then turns into a menu you can search, filter, plan with and even ask in plain language.
